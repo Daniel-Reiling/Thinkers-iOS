@@ -1,0 +1,325 @@
+"OK" = "OK";
+"Error" = "Error";
+"Success" = "Success";
+"Search" = "Search";
+
+"Google Login" = "Google Login";
+"Facebook Login" = "Facebook Login";
+"Email Login" = "Email Login";
+"Account Exist" = "Account Exist";
+
+"Check Network Connection" = "Check Network Connection";
+"No Internet Description" = "Please check your internet connection and try again.";
+"Unknown Error" = "Unknown Error";
+"Uknown Error Description" = "An internal error occurred during the login process. Please try again or contact support.";
+"Email not verified" = "Email not verified";
+"Account already exist with email" = "Account already exist with email";
+
+"Warning" = "Warning";
+"Continue" = "Continue";
+
+"Welcome Back" = "Welcome Back";
+"Enter your password below to access your account." = "Enter your password below to access your account.";
+"Password" = "Password";
+"Login" = "Login";
+
+"Sign Up Today" = "Sign Up Today";
+"Choose a password to create a new account." = "Choose a password to create a new account.";
+"Sign Up" = "Sign Up";
+
+"Let’s Get Started!" = "Let’s Get Started!";
+"Sign up or login and start scanning your notes." = "Sign up or login and start scanning your notes.";
+"Enter your email address" = "Enter your email address";
+"Continue" = "Continue";
+
+"Error providers" = "Your email is already associated with %s";
+"Please go back and login with it" = "Please go back and login with it";
+"View other sign in options" = "View other sign in options";
+
+"By signing in you accept our Terms of Use and Privacy Policy." = "By signing in you accept our Terms of Use and Privacy Policy.";
+
+"Terms of Use" = "Terms of Use";
+"Privacy Policy" = "Privacy Policy";
+"Sign in with Google" = "Sign in with Google";
+"Sign in with Facebook" = "Sign in with Facebook";
+"Sign in with Email" = "Sign in with Email";
+"View other sign in options" = "View other sign in options";
+
+"Thinkers Notebook" = "Thinkers Notebook";
+"Audio" = "Audio";
+"Video" = "Video";
+"Photo" = "Photo";
+"Whiteboard" = "Whiteboard";
+"Document" = "Document";
+"Text" = "Text";
+"Cancel" = "Cancel";
+
+"Forgot Password?" = "Forgot Password?";
+"We will send a reset password link to your email." = "We will send a reset password link to your email.";
+"Enter your email address" = "Enter your email address";
+"Password reset success" = "Email with password reset instructions has been sent sucessfully";
+
+"Enter your full name" = "Enter your full name";
+"Your name will be used when you share notes with others." = "Your name will be used when you share notes with others.";
+"What's Your Name?" = "What's Your Name?";
+
+//************************************************************************************************
+//
+//  Main
+//
+//************************************************************************************************
+
+"Main.Notes" = "Notes";
+"Main.Capture" = "Capture";
+"Main.Messages" = "Messages";
+"Main.Delete" = "Delete";
+"Main.Confirm" = "Confirm";
+"Main.Cancel" = "Cancel";
+"Main.Rename" = "Rename";
+"Main.MoveNotes" = "Move Notes";
+"Main.Folders" = "Folders";
+"Main.Recent" = "Recent";
+"Main.DeleteFolderConfirmation" = "Are you sure you would like to delete this folder? Everything within this folder will be deleted.";
+"Main.DeleteNoteConfirmation" = "Are you sure you would like to delete this note?";
+"Main.New" = "New";
+"Main.SeeAll" = "See All";
+
+//************************************************************************************************
+//
+//  Activity
+//
+//************************************************************************************************
+
+"Activity.Messages" = "Messages";
+"Activity.What's New" = "What's New";
+"Activity.Dismiss" = "Dismiss";
+"Activity.noCommentsTitle" = "No Comments";
+"Activity.noCommentsSubtitle" = "Share your notes with others to get comments and feedback on your ideas!";
+"Activity.noUnreadCommentsTitle" = "No Unread Comments";
+"Activity.noUnreadCommentsSubtitle" = "You have no unread comments. Time to share more ideas for feedback!";
+
+//************************************************************************************************
+//
+//  Settings
+//
+//************************************************************************************************
+
+"Settings.Settings" = "Settings";
+
+"Settings.Help & Support" = "Help & Support";
+"Settings.App Introduction" = "App Introduction";
+"Settings.Privacy Policy" = "Privacy Policy";
+"Settings.Developer Website" = "Developer Website";
+"Settings.THINKERS Notebook" = "THINKERS Notebook";
+"Settings.THINKERS Workshop" = "THINKERS Workshop";
+
+"Settings.Logout" = "Logout";
+"Settings.Cancel" = "Cancel";
+"Settings.Are you sure you would like to logout?" = "Are you sure you would like to logout?";
+
+//************************************************************************************************
+//
+//  Account Settings
+//
+//************************************************************************************************
+
+"AccountSettings.Your Account" = "Your Account";
+
+"AccountSettings.SUBSCRIPTION" = "SUBSCRIPTION";
+"AccountSettings.EMAIL ADDRESS" = "EMAIL ADDRESS";
+"AccountSettings.PASSWORD" = "PASSWORD";
+"AccountSettings.LINKED ACCOUNTS" = "LINKED ACCOUNTS";
+
+"AccountSettings.Change Password" = "Change Password";
+"AccountSettings.Delete Account" = "Delete Account";
+
+"AccountSettings.Apple" = "Apple";
+"AccountSettings.Google" = "Google";
+"AccountSettings.Facebook" = "Facebook";
+
+"AccountSettings.Take Image" = "Take Image";
+"AccountSettings.Camera Roll" = "Camera Roll";
+
+"AccountSettings.Delete" = "Delete";
+"AccountSettings.Cancel" = "Cancel";
+
+"AccountSettings.DeleteConfirmationMessage" = "Are you sure you would like to permenantly delete your account forever?";
+"AccountSettings.AreYouSure" = "Are You Sure?";
+"AccountSettings.DoubleDeleteConfirmationMessage" = "We will completely erase all informaiton and notes associated with your account. YOU CAN NOT UNDO THIS!";
+
+
+//************************************************************************************************
+//
+//  Change Password
+//
+//************************************************************************************************
+
+"ChangePassword.ChangePassword" = "Change Password";
+"ChangePassword.Update" = "Update";
+
+"ChangePassword.Enter new password" = "Enter new password";
+"ChangePassword.Confirm new password" = "Confirm new password";
+"ChangePassword.Enter old password" = "Enter old Password";
+
+"ChangePassword.Success" = "Success";
+"ChangePassword.SuccessMessage" = "Your password has been successfully updated.";
+"ChangePassword.Okay" = "Okay";
+
+//************************************************************************************************
+//
+//  Change Name
+//
+//************************************************************************************************
+
+"ChangeName.ChangeName" = "Change Name";
+"ChangePassword.Update" = "Update";
+
+"ChangeName.Enter new name" = "Enter new name";
+
+"ChangeName.Success" = "Success";
+"ChangeName.SuccessMessage" = "Your name has been successfully updated.";
+"ChangeName.Okay" = "Okay";
+
+//************************************************************************************************
+//
+//  Manage Tags
+//
+//************************************************************************************************
+
+"ManageTags.Manage Tags" = "Manage Tags";
+"ManageTags.Add Tag" = "Add Tag";
+"ManageTags.Edit" = "Edit";
+"ManageTags.Delete" = "Delete";
+"ManageTags.Edit" = "Edit";
+"ManageTags.Cancel" = "Cancel";
+"ManageTags.DeleteTagConfirmationMessage" = "Are you sure you would like to delete %@?";
+
+
+//************************************************************************************************
+//
+//  Tag Edit
+//
+//************************************************************************************************
+
+"TagEdit.Add Tag" = "Add Tag";
+"TagEdit.Edit Tag" = "Edit Tag";
+
+"TagEdit.Cancel" = "Cancel";
+"TagEdit.Add" = "Add";
+"TagEdit.Update" = "Update";
+
+"TagEdit.Enter Tag Name" = "Enter Tag Name";
+
+
+//************************************************************************************************
+//
+//  Folder Edit
+//
+//************************************************************************************************
+
+"FolderEdit.New Foler" = "New Folder";
+"FolderEdit.Edit Foler" = "Edit Folder";
+
+"FolderEdit.Create" = "Create";
+"FolderEdit.Update" = "Update";
+"FolderEdit.Color" = "Color";
+"FolderEdit.Set Color" = "Set Color";
+"FolderEdit.Image" = "Image";
+
+"FolderEdit.Enter folder name" = "Enter folder name";
+"FolderEdit.Public Folder" = "Public Folder";
+"FolderEdit.Folder Description Optional" = "Folder Description (optional)";
+"FolderEdit.Enter a description" = "Enter a description (optional)";
+
+"FolderEdit.Unsplash" = "Unsplash";
+"FolderEdit.Take Image" = "Take Image";
+"FolderEdit.Choose Image" = "Choose Image";
+"FolderEdit.Cancel" = "Cancel";
+
+//************************************************************************************************
+//
+//  Folder Details
+//
+//************************************************************************************************
+
+"FolderDetails.Search" = "Search";
+"FolderDetails.SortBy" = "Sort by";
+"FolderDetails.Tags" = "Tags";
+"FolderDetails.Comments" = "Comments";
+"FolderDetails.Type" = "Type";
+"FolderDetails.DateModified" = "Date Modified";
+"FolderDetails.DateCreated" = "Date Created";
+"FolderDetails.Name" = "Name";
+
+"FolderDetails.NewSubfolder" = "New Subfolder";
+"FolderDetails.NewNote" = "New Note";
+"FolderDetails.MakePublic" = "Make Public";
+"FolderDetails.BulkSelectNotes" = "Bulk Select Notes";
+"FolderDetails.DeleteFolder" = "Delete Folder";
+
+//************************************************************************************************
+//
+//  Note
+//
+//************************************************************************************************
+
+"Note.Comments" = "Comments";
+"Note.Share" = "Share";
+"Note.Last Change" = "Last Change";
+
+"Note.Delete" = "Delete";
+"Note.Cancel" = "Cancel";
+"Note.DeleteNoteConfirmation" = "Are you sure you would like to delete this note?";
+
+"Note.ChangeToPublicConfirmation" = "This not is set to private. Would you like to set this note to public to enable sharing?";
+"Note.Make Public" = "Make Public";
+
+"Note.OpenSharedNote" = "Open Shared Note";
+
+//************************************************************************************************
+//
+//  Note Edit
+//
+//************************************************************************************************
+
+"NoteEdit.Edit Note" = "Edit Note";
+"NoteEdit.Update" = "Update";
+"NoteEdit.Back" = "Back";
+
+"NoteEdit.NamePlaceholder" = "Enter note title";
+"NoteEdit.publicNote" = "Public Note";
+"NoteEdit.noteDescriptionInfoTitle" = "Note Description (optional)";
+"NoteEdit.descriptionPlaceholder" = "Enter a description";
+
+"NoteEdit.Tags" = "Tags";
+"NoteEdit.noFolder" = "No Folder";
+
+"NoteEdit.Add" = "Add";
+"NoteEdit.Add Tag" = "Add Tag";
+"NoteEdit.tagNamePlaceholder" = "Enter tag name";
+
+
+//************************************************************************************************
+//
+//  Crop Audio
+//
+//************************************************************************************************
+
+"CropAudio.Title" = "Crop Audio";
+"CropAudio.Crop" = "Crop";
+"CropAudio.Delete" = "Delete";
+"CropAudio.Delete.Confimration" = "Are you sure you want to delete this audio file?";
+
+//************************************************************************************************
+//
+//  Subscriptions
+//
+//************************************************************************************************
+
+
+"Subscriptions.Close" = "Close";
+"Subscriptions.BottomText" = "*Terms of Use* and *Privacy Policy*";
+"Subscriptions.Title" = "Unlock Every Feature";
+"Subscriptions.Subtitle" = "Start your 3 day free trial.";
+"Subscriptions.PrivacyPolicy" = "Privacy Policy";
+"Subscriptions.TermsOfUse" = "Terms of Use";

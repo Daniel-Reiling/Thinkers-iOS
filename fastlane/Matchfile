@@ -1,0 +1,7 @@
+storage_mode("git")
+git_url("git@github.com:ThinkerManifesto/ios-certificates.git")
+
+type("development") # The default type, can be: appstore, adhoc, enterprise or development
+
+app_identifier(["com.arkentech.Thinkers-Notebook", "com.arkentech.Thinkers-Notebook.Widgets"])
+username("daniel.reiling@gmail.com") # Your Apple Developer Portal username

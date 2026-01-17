@@ -1,0 +1,20 @@
+excluded: # paths to ignore during linting. Takes precedence over `included`.
+  - Carthage
+  - Pods
+  - vendor
+  - fastlane
+  - .bundle
+
+identifier_name:
+  allowed_symbols: "_"
+  excluded: # excluded via string array
+    - id
+
+disabled_rules: # rule identifiers to exclude from running
+  - line_length
+  - cyclomatic_complexity
+  - file_length
+  - function_body_length
+  - type_body_length
+  - trailing_whitespace
+  - nesting

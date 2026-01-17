@@ -1,0 +1,15 @@
+{
+  "images" : [
+    {
+      "filename" : "folder_overlay_image_public.pdf",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  },
+  "properties" : {
+    "preserves-vector-representation" : true
+  }
+}

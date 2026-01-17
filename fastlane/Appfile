@@ -1,0 +1,5 @@
+app_identifier("com.arkentech.Thinkers-Notebook") # The bundle identifier of your app
+apple_id("REMOVED") # Your Apple email address
+
+team_id "REMOVED" # Developer Portal Team ID
+itc_team_id "REMOVED" # App Store Connect Team ID

@@ -1,0 +1,21 @@
+strings:
+  inputs: Thinkers Notebook/Supporting Files/SwiftGen/Localizable.strings
+  filter: .+\.strings$
+  outputs:
+    - templateName: structured-swift4
+      output: Thinkers Notebook/Supporting Files/SwiftGen/Generated/Strings.swift
+      params:
+        enumName: Strings
+xcassets:
+  inputs:
+    - Thinkers Notebook/Supporting Files/Assets.xcassets
+  outputs:
+    - templateName: swift4
+      output: Thinkers Notebook/Supporting Files/SwiftGen/Generated/Assets.swift
+ib:
+  inputs: Thinkers Notebook
+  outputs:
+    - templateName: scenes-swift4
+      output: Thinkers Notebook/Supporting Files/SwiftGen/Generated/Storyboard.swift
+    - templateName: segues-swift4
+      output: Thinkers Notebook/Supporting Files/SwiftGen/Generated/Segues.swift

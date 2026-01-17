@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="17154" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="xTU-HI-aNI">
+    <device id="retina6_5" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17124"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Scanner View Controller-->
+        <scene sceneID="NQD-lP-XJF">
+            <objects>
+                <viewController id="xTU-HI-aNI" customClass="ScannerViewController" customModule="THINKERS" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="9p2-m9-bWf">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="BcM-Ij-Eyt">
+                                <rect key="frame" x="0.0" y="88" width="414" height="654"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </view>
+                            <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Flash Off" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ZZ3-LZ-2Rc" customClass="PaddedLabel" customModule="THINKERS" customModuleProvider="target">
+                                <rect key="frame" x="171.33333333333334" y="108" width="71.666666666666657" height="20.333333333333343"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <toolbar opaque="NO" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ehg-sq-hNO" customClass="ScannerToolbar" customModule="THINKERS" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="44" width="414" height="44"/>
+                                <items>
+                                    <barButtonItem style="plain" id="4wM-nj-SQf">
+                                        <button key="customView" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" id="fDQ-Aa-WDe">
+                                            <rect key="frame" x="20" y="0.0" width="48" height="44"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                            <state key="normal" title="Close"/>
+                                        </button>
+                                    </barButtonItem>
+                                    <barButtonItem style="plain" systemItem="flexibleSpace" id="bbO-Tn-wMf"/>
+                                    <barButtonItem style="plain" id="3PT-At-8nh">
+                                        <button key="customView" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" id="Zt0-sI-hcS">
+                                            <rect key="frame" x="179" y="0.0" width="56" height="44"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                            <state key="normal" image="bolt" catalog="system"/>
+                                        </button>
+                                    </barButtonItem>
+                                    <barButtonItem style="plain" systemItem="flexibleSpace" id="20q-XR-wJe"/>
+                                    <barButtonItem style="plain" id="qnc-Fn-X4I">
+                                        <button key="customView" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" id="A0Y-mw-TZO">
+                                            <rect key="frame" x="338" y="0.0" width="56" height="44"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                            <state key="normal" image="auto_shutter_icon"/>
+                                        </button>
+                                    </barButtonItem>
+                                </items>
+                            </toolbar>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="FPD-Oh-znz" userLabel="Bottom UI">
+                                <rect key="frame" x="0.0" y="742" width="414" height="120"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleAspectFit" distribution="fillEqually" alignment="center" spacing="40" translatesAutoresizingMaskIntoConstraints="NO" id="5if-Re-rLy">
+                                        <rect key="frame" x="47" y="20" width="320" height="80"/>
+                                        <subviews>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="crI-9C-gyn">
+                                                <rect key="frame" x="0.0" y="0.0" width="80" height="80"/>
+                                                <subviews>
+                                                    <button hidden="YES" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="KLT-wg-ouw" customClass="ScanSummaryButton" customModule="THINKERS" customModuleProvider="target">
+                                                        <rect key="frame" x="5" y="5" width="70" height="70"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="width" secondItem="KLT-wg-ouw" secondAttribute="height" id="2Om-Qy-AqK"/>
+                                                        </constraints>
+                                                    </button>
+                                                </subviews>
+                                                <constraints>
+                                                    <constraint firstItem="KLT-wg-ouw" firstAttribute="leading" secondItem="crI-9C-gyn" secondAttribute="leading" constant="5" id="8E2-Kb-DUF"/>
+                                                    <constraint firstAttribute="bottom" secondItem="KLT-wg-ouw" secondAttribute="bottom" constant="5" id="9Ws-db-Rfs"/>
+                                                    <constraint firstItem="KLT-wg-ouw" firstAttribute="top" secondItem="crI-9C-gyn" secondAttribute="top" constant="5" id="PdA-w7-2VR"/>
+                                                    <constraint firstAttribute="trailing" secondItem="KLT-wg-ouw" secondAttribute="trailing" constant="5" id="tVH-yW-kKZ"/>
+                                                </constraints>
+                                            </view>
+                                            <button opaque="NO" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ix9-Cy-uZG">
+                                                <rect key="frame" x="120" y="0.0" width="80" height="80"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" secondItem="ix9-Cy-uZG" secondAttribute="height" multiplier="1:1" id="Ngt-DX-rWI"/>
+                                                </constraints>
+                                                <state key="normal" image="scan_button"/>
+                                                <connections>
+                                                    <action selector="onScan:" destination="xTU-HI-aNI" eventType="touchUpInside" id="RNi-T6-tov"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="73K-lF-whV" customClass="ScannerSaveButton" customModule="THINKERS" customModuleProvider="target">
+                                                <rect key="frame" x="240" y="25" width="80" height="30"/>
+                                                <state key="normal" title="Save"/>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="bottom" secondItem="5if-Re-rLy" secondAttribute="bottom" constant="20" id="3wP-cY-sVl"/>
+                                    <constraint firstItem="5if-Re-rLy" firstAttribute="top" secondItem="FPD-Oh-znz" secondAttribute="top" constant="20" id="Dfe-of-Wds"/>
+                                    <constraint firstAttribute="height" constant="120" id="LMZ-uO-Bz6"/>
+                                    <constraint firstItem="5if-Re-rLy" firstAttribute="centerX" secondItem="FPD-Oh-znz" secondAttribute="centerX" id="SMw-Y5-xkb"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="SaL-xs-uev"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="FPD-Oh-znz" firstAttribute="leading" secondItem="SaL-xs-uev" secondAttribute="leading" id="2QP-Ce-3Uh"/>
+                            <constraint firstItem="BcM-Ij-Eyt" firstAttribute="leading" secondItem="SaL-xs-uev" secondAttribute="leading" id="OAE-IH-6SA"/>
+                            <constraint firstItem="BcM-Ij-Eyt" firstAttribute="top" secondItem="ehg-sq-hNO" secondAttribute="bottom" id="PG6-LA-zKB"/>
+                            <constraint firstItem="SaL-xs-uev" firstAttribute="bottom" secondItem="FPD-Oh-znz" secondAttribute="bottom" id="VKU-kv-iAp"/>
+                            <constraint firstItem="ehg-sq-hNO" firstAttribute="trailing" secondItem="SaL-xs-uev" secondAttribute="trailing" id="Yhy-yC-tcb"/>
+                            <constraint firstItem="ehg-sq-hNO" firstAttribute="leading" secondItem="SaL-xs-uev" secondAttribute="leading" id="ZQt-0C-UEv"/>
+                            <constraint firstItem="FPD-Oh-znz" firstAttribute="top" secondItem="BcM-Ij-Eyt" secondAttribute="bottom" id="ZTt-nM-h6E"/>
+                            <constraint firstItem="ZZ3-LZ-2Rc" firstAttribute="top" secondItem="ehg-sq-hNO" secondAttribute="bottom" constant="20" id="e06-tL-8a8"/>
+                            <constraint firstItem="ZZ3-LZ-2Rc" firstAttribute="centerX" secondItem="9p2-m9-bWf" secondAttribute="centerX" id="etA-CP-Fq5"/>
+                            <constraint firstItem="BcM-Ij-Eyt" firstAttribute="trailing" secondItem="SaL-xs-uev" secondAttribute="trailing" id="hVL-xd-A4M"/>
+                            <constraint firstItem="ehg-sq-hNO" firstAttribute="top" secondItem="SaL-xs-uev" secondAttribute="top" id="ilD-C9-m3Z"/>
+                            <constraint firstItem="SaL-xs-uev" firstAttribute="trailing" secondItem="FPD-Oh-znz" secondAttribute="trailing" id="qkA-1c-HPQ"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="autoCaptureButton" destination="A0Y-mw-TZO" id="aHR-8B-ofv"/>
+                        <outlet property="bottomUIContainer" destination="FPD-Oh-znz" id="R2c-At-Crh"/>
+                        <outlet property="cameraPreview" destination="BcM-Ij-Eyt" id="juU-Sd-qRZ"/>
+                        <outlet property="cancelButton" destination="fDQ-Aa-WDe" id="Ohp-RJ-a7q"/>
+                        <outlet property="flashButton" destination="Zt0-sI-hcS" id="kFn-4Z-alG"/>
+                        <outlet property="hintLabel" destination="ZZ3-LZ-2Rc" id="HaH-Bi-f54"/>
+                        <outlet property="saveButton" destination="73K-lF-whV" id="hzE-Pc-ct0"/>
+                        <outlet property="scanButton" destination="ix9-Cy-uZG" id="4kb-or-zeS"/>
+                        <outlet property="scanSummaryButton" destination="KLT-wg-ouw" id="own-kd-jUH"/>
+                        <outlet property="scannerToolbar" destination="ehg-sq-hNO" id="5DV-W5-JVx"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="lZ1-kC-dPc" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-458" y="100"/>
+        </scene>
+        <!--Scan Review View Controller-->
+        <scene sceneID="LYP-5G-2H3">
+            <objects>
+                <viewController storyboardIdentifier="ScanReviewViewController" extendedLayoutIncludesOpaqueBars="YES" id="BTr-i3-2RQ" customClass="ScanReviewViewController" customModule="THINKERS" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="L6I-s4-u0A" customClass="ScanR">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="t2g-4d-Gjz" customClass="ImageSlideshow" customModule="ImageSlideshow">
+                                <rect key="frame" x="0.0" y="88" width="414" height="808"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="CPy-Dk-Bei"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="CPy-Dk-Bei" firstAttribute="trailing" secondItem="t2g-4d-Gjz" secondAttribute="trailing" id="Wxb-l2-aAH"/>
+                            <constraint firstAttribute="bottom" secondItem="t2g-4d-Gjz" secondAttribute="bottom" id="b3r-wx-gJd"/>
+                            <constraint firstItem="t2g-4d-Gjz" firstAttribute="top" secondItem="CPy-Dk-Bei" secondAttribute="top" id="mRB-Cm-JRd"/>
+                            <constraint firstItem="t2g-4d-Gjz" firstAttribute="leading" secondItem="CPy-Dk-Bei" secondAttribute="leading" id="nWe-U3-FOL"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="Ytn-kf-t6d"/>
+                    <connections>
+                        <outlet property="slideshow" destination="t2g-4d-Gjz" id="NZf-Jb-vvt"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Fdf-59-7vJ" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1789.8550724637682" y="99.776785714285708"/>
+        </scene>
+        <!--Scan Review Navigation Controller-->
+        <scene sceneID="v51-Gp-ghf">
+            <objects>
+                <navigationController storyboardIdentifier="ScanReviewNavigationController" automaticallyAdjustsScrollViewInsets="NO" id="w4P-6w-PWw" customClass="ScanReviewNavigationController" customModule="THINKERS" customModuleProvider="target" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="lMb-g1-OiP">
+                        <rect key="frame" x="0.0" y="44" width="414" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BTr-i3-2RQ" kind="relationship" relationship="rootViewController" id="7de-44-f2U"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gHa-y7-7EM" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="878" y="100"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="auto_shutter_icon" width="28" height="28"/>
+        <image name="bolt" catalog="system" width="101" height="128"/>
+        <image name="scan_button" width="126" height="126"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

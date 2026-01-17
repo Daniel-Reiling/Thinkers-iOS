@@ -1,0 +1,216 @@
+default_platform(:ios)
+
+platform :ios do
+
+  desc "Register new device"
+  lane :register_new_device do  |options|
+    
+      device_name = prompt(text: "Enter the device name: ")
+      device_udid = prompt(text: "Enter the device UDID: ")
+      device_hash = {}
+      device_hash[device_name] = device_udid
+
+      register_devices(
+	      devices: device_hash
+      )
+
+      match(type: "development")
+  end
+
+  desc "Upload new build to Testflight"
+  lane :beta do |options|
+
+    # Bumb version before building to submit to xcode
+    api_key = appstore_api_key
+
+    match(
+      type: "appstore",
+      readonly: true
+    )
+
+    build_app(scheme: "Thinkers Notebook")
+
+    upload_to_testflight(
+      team_id: "REMOVED",
+    )
+
+    # Notifications
+
+    version_name = get_version_number_from_xcodeproj(
+      target: "Thinkers Notebook"
+    )
+
+    # Email notification to dev_team for new release
+    release_message = "Version " + version_name + " available for testing on App Store Connect."
+
+    # Display native macOS notification
+    notification(title: "Beta Release Complete!", message: release_message)
+
+  end
+
+  desc "Release a new version to the App Store"
+  lane :release do 
+
+    ensure_git_status_clean
+
+    ensure_git_branch(
+      branch: "master"
+    )
+
+    match(
+      type: "appstore",
+      readonly: true
+    )
+
+    build_app(scheme: "Thinkers Notebook")
+
+    upload_to_app_store(
+      team_id: "REMOVED",
+    )
+
+    version_name = get_version_number_from_xcodeproj(
+      target: "Thinkers Notebook"
+    )
+
+    # Email notification to dev_team for new release
+    release_message = "Version " + version_name + " available for release on App Store Connect."
+
+    # Display native macOS notification
+    notification(title: "Beta Release Complete!", message: release_message)
+
+    # Send email notification
+    mailgun(
+      postmaster: "REMOVED",
+      apikey: "REMOVED",
+      to: "REMOVED",
+      from: "Thinkers Notebook [iOS] <REMOVED>",
+      message: release_message,
+      app_link: "https://appstoreconnect.apple.com"
+    )
+
+  end
+
+  desc "Generate new certificates & profiles for development & appstore"
+  lane :generate_match do
+    match_configuration(
+      type: "development",
+      readonly: false
+    )
+  
+    match_configuration(
+      type: "appstore",
+      readonly: false
+    )
+  end
+
+  desc "Nuke all certificates & profiles for development & appstore"
+  lane :nuke_all do 
+    nuke_match_configuration(
+      type: "development"
+    )
+
+    nuke_match_configuration(
+      type: "appstore"
+    )
+  end
+
+  desc "Bump verison number and commit changes"
+  lane :bump do |options|
+
+    ensure_git_status_clean
+
+    ensure_git_branch(
+      branch: 'develop'
+    )
+
+    bump_type = options[:type]
+
+    if bump_type == "major"
+      increment_version_number_in_xcodeproj(bump_type: 'major')
+      increment_build_number_in_xcodeproj
+    elsif bump_type == "minor"
+      increment_version_number_in_xcodeproj(bump_type: 'minor')
+      increment_build_number_in_xcodeproj
+    elsif bump_type == "fix"
+      increment_version_number_in_xcodeproj(bump_type: 'patch')
+      increment_build_number_in_xcodeproj
+    elsif bump_type == "same"
+      increment_build_number_in_xcodeproj
+    end
+
+
+    version_name = get_version_number_from_xcodeproj(
+      target: "Thinkers Notebook"
+    )
+    
+    version_code = get_build_number_from_xcodeproj(
+      target: "Thinkers Notebook"
+    )
+
+    commit_message = "Version bump to v" + version_name + " - " + version_code
+    git_tag = "v" + version_name + "-" + version_code
+
+    git_commit(
+      path: "./Thinkers Notebook.xcodeproj/project.pbxproj",
+      message: commit_message
+    )
+
+    add_git_tag(
+     tag: git_tag
+    )
+
+    push_to_git_remote
+
+  end
+
+  desc "Download dsyms from App Store Connect and upload to Crashlytics"
+  lane :refresh_dsyms do
+    download_dsyms                  # Download dSYM files from iTC
+    upload_symbols_to_crashlytics   # Upload them to Crashlytics
+    clean_build_artifacts           # Delete the local dSYM files
+  end
+
+  #
+  # Private Lanes
+  #
+  private_lane :nuke_match_configuration do |options|
+
+    api_key = app_store_connect_api_key(
+      key_id: ENV["APP_STORE_CONNECT_KEY_ID"],
+      issuer_id: ENV["APP_STORE_CONNECT_ISSUER_ID"],
+      key_content: ENV["APP_STORE_CONNECT_API_KEY_B64"],
+      is_key_content_base64: true,
+      in_house: false
+    )
+
+    match_nuke(
+      type: options[:type], 
+      api_key: api_key
+    )
+
+  end
+
+  private_lane :match_configuration do |options|
+
+    api_key = appstore_api_key
+  
+    sync_code_signing(
+      type: options[:type],
+      api_key: api_key,
+      readonly: options[:readonly],
+      verbose: true
+    )
+  end
+  
+  private_lane :appstore_api_key do 
+    api_key = app_store_connect_api_key(
+      key_id: ENV["THINKERS_APP_STORE_CONNECT_KEY_ID"],
+      issuer_id: ENV["THINKERS_APP_STORE_CONNECT_ISSUER_ID"],
+      key_content: ENV["THINKERS_APP_STORE_CONNECT_API_KEY_B64"],
+      is_key_content_base64: true,
+      in_house: false
+    )
+    api_key
+  end
+
+end
